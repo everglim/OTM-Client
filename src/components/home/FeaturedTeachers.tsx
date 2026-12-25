@@ -82,7 +82,7 @@ export default function FeaturedTeachers() {
           <div className="max-w-xl">
             <span className="mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#2AAF50]">
               <span className="h-1.5 w-1.5 rounded-full bg-[#2AAF50]" />
-              Meet the educators
+              Explore educator profiles
             </span>
 
             <h2 className="text-3xl font-semibold tracking-tight text-[#1A1D1C] sm:text-4xl">
