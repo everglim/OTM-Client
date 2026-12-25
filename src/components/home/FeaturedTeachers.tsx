@@ -226,7 +226,7 @@ export default function FeaturedTeachers() {
 
           <Link
             href="/teach"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#1A1D1C] px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-[#2AAF50]"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#1A1D1C] px-6 py-3 text-sm font-semibold !text-white transition-all hover:bg-[#2AAF50]"
           >
             Become a teacher
             <ArrowRight size={16} />
